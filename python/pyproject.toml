@@ -25,7 +25,7 @@ mech = ["build123d==0.13.0"]
 shapes = ["pyshacl==0.40.2"]
 docs = ["typst==0.15.2"]
 all = ["tracebridge[pdf,visa,can,shapes]"]
-dev = ["pytest>=9.2.0", "reportlab>=5.1.0", "tracebridge[all]", "tracebridge[mech]; python_version >= '3.11'"]
+dev = ["pytest>=9.2.0", "reportlab>=5.1.2", "tracebridge[all]", "tracebridge[mech]; python_version >= '3.11'"]
 
 [tool.setuptools.packages.find]
 where = ["."]
